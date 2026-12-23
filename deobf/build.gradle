@@ -1,0 +1,63 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
+dependencies {
+    implementation fileTree(dir: 'lib', include: ['*.jar'])
+}
+
+application {
+    mainClass = 'deobf.InventoryMain'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+// 清单: gradle run  (默认读取上级目录里的原始 JAR,只读)
+tasks.named('run') {
+    args file('..'), file('../mappings')
+}
+
+def original = file('../BlockDelta-fabric-26.3-1.1.1-sword-skin-obf.jar')
+def deobfuscated = file('../BlockDelta-fabric-26.3-1.1.1-sword-skin-obf-deobf.jar')
+def hostClasspath = layout.buildDirectory.file('host-classpath.txt')
+
+// 只用于计算类型层级的宿主类: Loom 缓存里的 Minecraft 与各依赖 (-PgradleCaches=... 可改位置)
+tasks.register('hostClasspath') {
+    def caches = file(findProperty('gradleCaches') ?: new File(gradle.gradleUserHomeDir, 'caches'))
+    outputs.file hostClasspath
+    outputs.upToDateWhen { false }
+    doLast {
+        def minecraft = new File(caches, 'fabric-loom/26.3/minecraft-merged.jar')
+        if (!minecraft.exists()) throw new GradleException("缺少 ${minecraft}: 先在 rebuild 工程执行一次 gradlew compileJava")
+        def libraries = fileTree(new File(caches, 'modules-2/files-2.1')) {
+            ['com.google.code.gson', 'com.mojang', 'it.unimi.dsi', 'net.fabricmc', 'net.fabricmc.fabric-api', 'org.joml', 'org.lwjgl', 'org.jspecify', 'org.slf4j', 'com.google.guava'].each { include "${it}/**/*.jar" }
+            exclude '**/*-sources.jar', '**/*-javadoc.jar', '**/*natives*'
+        }
+        hostClasspath.get().asFile.text = ([minecraft] + libraries.files.sort()).collect { it.path.replace('\\', '/') }.join('\n') + '\n'
+    }
+}
+
+// native 方法体提升为 JVM 指令 (需要 Python 3 + capstone + unicorn; -Ppython=... 指定解释器)
+tasks.register('liftNative', Exec) {
+    workingDir 'native-lift'
+    commandLine findProperty('python') ?: 'python', '-X', 'utf8', 'lift_ssa.py', '120', '^(?!.*jnicClinit)'
+}
+
+tasks.register('deobf', JavaExec) {
+    group = 'deobf'
+    description = '原始 JAR -> 无 JNIC、无混淆、完整命名的 -deobf.jar'
+    dependsOn 'classes', 'hostClasspath', 'liftNative'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'deobf.DeobfMain'
+    maxHeapSize = '3g'
+    args original, deobfuscated, file('../mappings'), hostClasspath.get().asFile, file('native-lift/build/ssa'), file('../mappings/names.tsv'), 'strict'
+}

@@ -1,0 +1,16 @@
+# 原版与还原后的 JAR、源码、资源：第三方内容，不随仓库分发
+*.jar
+!deobf/lib/*.jar
+!deobf/native-lift/lib/*.jar
+!deobf/gradle/wrapper/gradle-wrapper.jar
+/rebuild/
+
+# 解包产物、内存快照与编译产物
+/deobf/native-analysis/out/
+/deobf/source-tools/
+build/
+.gradle/
+__pycache__/
+
+# 含本机路径的日志
+*.log

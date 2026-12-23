@@ -1,0 +1,5 @@
+方法	录制	用例	一致	其中异常	超限	覆盖	分支	JNI调用	秒	首个差异
+/a/c.a(III)I@0xdb1f0	925	10	10	3	0	4	4	147	0.6	
+/h/a.a(Ljava/io/InputStream;)Ljava/io/InputStream;@0x29cad0	17	10	10	1	0	9	10	839	0.9	
+/h/a.a(Ljava/lang/String;)Z@0x291250	34	9	9	0	0	7	7	947	0.8	
+/h/a.a(Ljava/lang/String;Ljava/io/InputStream;)Ljava/io/InputStream;@0x297d70	15	8	8	2	0	8	8	607	0.7	

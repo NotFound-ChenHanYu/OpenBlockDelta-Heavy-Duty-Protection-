@@ -1,0 +1,11 @@
+{
+  "说明": "各类 $jnicClinit 中除字符串解密以外的动作。依据: 在模拟器中执行 $jnicClinit 时记录的 JNI 调用尾部 (见 native-diff/clinit.py 与 reports/native-layer.md)。指令格式与 build/ssa/*.json 相同。",
+  "dev/nachoneko/blockdelta/a/f": [["LDC","I",8],["NEWARRAY","Ljava/lang/String;"],
+    ["DUP"],["LDC","I",0],["LDC","STRING","f"],["AASTORE"],["DUP"],["LDC","I",1],["LDC","STRING","fr"],["AASTORE"],["DUP"],["LDC","I",2],["LDC","STRING","r"],["AASTORE"],["DUP"],["LDC","I",3],["LDC","STRING","br"],["AASTORE"],
+    ["DUP"],["LDC","I",4],["LDC","STRING","b"],["AASTORE"],["DUP"],["LDC","I",5],["LDC","STRING","bl"],["AASTORE"],["DUP"],["LDC","I",6],["LDC","STRING","l"],["AASTORE"],["DUP"],["LDC","I",7],["LDC","STRING","fl"],["AASTORE"],
+    ["FIELD","PUTSTATIC","dev/nachoneko/blockdelta/a/f","a","[Ljava/lang/String;"]],
+  "dev/nachoneko/blockdelta/c/a": [["INVOKE","static","dev/nachoneko/blockdelta/c/a","b","()Ldev/nachoneko/blockdelta/c/d;"],["FIELD","PUTSTATIC","dev/nachoneko/blockdelta/c/a","c","Ldev/nachoneko/blockdelta/c/d;"],
+    ["FIELD","GETSTATIC","dev/nachoneko/blockdelta/c/a","c","Ldev/nachoneko/blockdelta/c/d;"],["INVOKE","virtual","dev/nachoneko/blockdelta/c/d","a8","()Ljava/util/Map;"],["FIELD","PUTSTATIC","dev/nachoneko/blockdelta/c/a","d","Ljava/util/Map;"]],
+  "dev/nachoneko/blockdelta/h/a": [["LDC","STRING","BDR2REF1"],["FIELD","GETSTATIC","java/nio/charset/StandardCharsets","US_ASCII","Ljava/nio/charset/Charset;"],
+    ["INVOKE","virtual","java/lang/String","getBytes","(Ljava/nio/charset/Charset;)[B"],["FIELD","PUTSTATIC","dev/nachoneko/blockdelta/h/a","a","[B"]]
+}

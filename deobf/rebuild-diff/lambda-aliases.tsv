@@ -1,0 +1,5 @@
+# 编译产物中的合成 lambda 方法名 -> 原混淆 JAR 中对应的方法名
+# 列: 原混淆类(内部名)	编译产物方法名	原方法名	语义描述符
+dev/nachoneko/blockdelta/g/j	lambda$flattenAt$0	lambda$atHeight$0	(FLdev/nachoneko/blockdelta/model/LimbVertex;)Ldev/nachoneko/blockdelta/model/LimbVertex;
+dev/nachoneko/blockdelta/g/m	lambda$attach$0	lambda$attached$0	(Ldev/nachoneko/blockdelta/model/SkinPartModel;Ljava/lang/String;Ljava/lang/String;)V
+dev/nachoneko/blockdelta/g/m	lambda$evaluate$0	lambda$sampleFrame$1	(Ldev/nachoneko/blockdelta/model/BoneClip;Ljava/lang/String;)Ldev/nachoneko/blockdelta/model/PosedSkinPart;

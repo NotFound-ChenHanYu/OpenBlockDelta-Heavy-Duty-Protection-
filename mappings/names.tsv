@@ -1,0 +1,199 @@
+# 语义名称表: 每行若干 "编号 名称",编号见 symbols.tsv
+# 武器定义
+C134 weapon/WeaponRegistry f653 W12 f654 W14 f655 W10 f656 W13 f657 W09 f658 W17 f659 W11 f660 W01 f661 W19 f662 W05 f663 ALL f664 W16 f665 W03 f666 W06 f667 W02 f668 W04 f669 W18 f670 W15 f671 W07 f672 W08 f673 BY_ITEM_ID
+m600 byItemId m601 all
+C135 weapon/WeaponDefinition f674 clipAliases f675 id f676 formSuffixes f677 baseProfile f678 profiles f679 quality f680 effects f681 defaultPlayback f682 soundEvents f683 completionForms f684 assetId f685 models f686 playbacks f687 boneFallbacks f688 defaultForm
+m602 openResource m603 itemId m604 preloadTextureNames m605 defaultForm m606 loadModel m607 soundEvents m608 worldMeshes m609 model m610 resolveForm m611 defaultProfile m612 resourceRoot m613 textureId m614 effects m615 registeredSoundEvents m616 soundEvent m617 resolveClip m618 defaultPlayback m619 profile m620 completionForm m621 assetId m622 playback m623 id m624 remoteSoundEvent m625 quality m626 boneFallbacks m627 defaultModel m628 forms
+# 动画
+C001 animation/LimbSegment f001 $VALUES m001 $values
+C002 animation/HeadPoseMath m002 applyViewRotation
+C003 animation/HumanoidMocapLibrary f002 weaponBindings f003 clips f004 boneNames f005 parentIndices f006 boneIndices f007 upperBodyMask
+m003 stateBindings m004 clipCount m005 overlayUpperBody m006 clipDuration m007 resolveClip m008 getInstance m009 toModelMatrices m010 readQuaternion m011 applyAdditive m012 readName m013 computeGripTransform m014 mergeUpperBody m015 boneIndex m016 mergeArms m017 actionDuration m018 replaceBones m019 blend m020 sample m021 requireRange m022 boneCount m023 hasClip m024 hasAction m025 applyAdditiveExcept m026 readVector m027 worldRotation
+C004 animation/HumanoidMocapLibraryHolder f008 INSTANCE m028 load
+C005 animation/SkeletonPose f009 translations f010 scales f011 rotations
+C006 animation/ThirdPersonPoseSolver f012 lastUpdateTime f013 attachmentBlendStart f014 rightHandBones f015 attachmentBlendFrom f016 locomotionBlendStart f017 attachmentSnapshot f018 transitionStart f019 medicalBlendStart f020 library f021 leftArmBlendFrom f022 actionClip f023 referenceMatrices f024 DIRECTION_SUFFIXES f025 weaponState f026 locomotion f027 transitionClip f028 locomotionBlendFrom f029 actionBlendFrom f030 actionStart f031 locomotionStart f032 referencePose f033 actionDuration f034 movement f035 loopStart f036 weaponScale f037 actionBlendStart f038 weaponId f039 actionSpeed f040 medicalBlendFrom f041 actionName
+m029 handPositionOnWeapon m030 playAction m031 solve m032 selectTransitionClip m033 orientAlong m034 leftHandGripWeight m035 captureAttachmentBlend m036 sampleLocomotion m037 sampleBlendedLocomotion m038 handTransform m039 remapForWeapon m040 attachLeftHand m041 requireFiniteTime m042 blendProgress m043 buildPose m044 directionalClip m045 partTransform m046 boneRotation m047 isMedicalItem m048 pullWithinReach m049 solveTwoBoneIk m050 classifyLocomotion m051 update m052 applyWeaponPose m053 locomotionCategory m054 samplePose m055 cancelAction m056 playAction m057 solveLimb m058 putLimb m059 bonePosition m060 actionSampleTime m061 actionElapsed m062 reset
+C007 animation/ThirdPersonPlayerPose f042 limbs f043 leftLeg f044 hips f045 actionTime f046 rightArm f047 actionName f048 leftHandMatrix f049 weaponState f050 rightLeg f051 head f052 weaponMatrix f053 weaponId f054 attachmentBlend f055 torso f056 leftArm
+m063 attachmentBlend m064 weaponState m065 weaponMatrix m066 weaponId m067 limb m068 transformBy m069 leftHandMatrix m070 head m071 mirrored m072 leftArm m073 mirror m074 actionTime m075 hips m076 rightLeg m077 torso m078 rightArm m079 withAttachmentBlend m080 actionName m081 leftLeg m082 limbs
+C008 animation/ThirdPersonPlayerPose$1 f057 $SwitchMap$dev$nachoneko$blockdelta$animation$LimbSegment
+C009 animation/WeaponScale f058 THIRD_PERSON
+C010 animation/CameraAnimationSet f059 tracks m083 sample
+C011 animation/WeaponFormCycle f060 currentIndex f061 pendingSteps f062 forms f063 revision m084 pendingSteps m085 current m086 requestNext m087 applyPending m088 revision
+C012 animation/WeaponMovementPoseBlender f064 proneReferencePose f065 proneWeaponOffset f066 idlePose f067 movementReferencePose f068 cameraBlendFrom f069 targetClip f070 blendFrom f071 skipProneTransition f072 MIN_ALIGNED_COSINE f073 currentClip f074 started f075 clipStart f076 model f077 leftHandLeads
+m089 rotationDiffers m090 update m091 update m092 swapHands m093 weaponInHand m094 sampleCamera m095 sampleHands m096 startClip m097 transformAll
+C013 animation/WeaponAnimationStateMachine f078 bufferedAttackUntil f079 clipStart f080 attackStart f081 INPUT_BUFFER_MARGIN f082 attackClipCount f083 attackWaitUntil f084 locomotionPose f085 currentClip f086 nextAttackIndex f087 attackCooldownUntil f088 EPSILON f089 config f090 locomotionCamera f091 blendInDuration f092 frozenSnapshot f093 bufferedAttackIndex f094 sequence f095 waitStart f096 previousClip f097 restartCombo f098 stopped
+m098 isStopped m099 stop m100 clearBufferedAttack m101 config m102 rejectAttack m103 snapshot m104 inspect m105 finishedSnapshot m106 inspect m107 parseConfig m108 isAttacking m109 requireFinite m110 progress m111 equip m112 switchConfig m113 canAttack m114 bufferAttack m115 reset m116 readNonNegative m117 setLocomotionPose m118 tryAttack m119 isAttackReady m120 restartStart m121 isNumberedAttack m122 attackCharge m123 play m124 setLocomotionCamera m125 advance
+C014 animation/HumanoidMocapClip f099 frameRate f101 frameCount f100 samples
+C015 animation/PlayerMovementInput f102 forwardSpeed f103 sidewaysSpeed f104 verticalSpeed f106 sprinting f105 crouching f108 swimming f107 onGround f109 prone m126 horizontalSpeed m127 idle
+C016 animation/TwoBoneIkResult f112 root f110 joint f111 end f113 upperRotation f114 lowerRotation
+C017 animation/AttachmentBlendState f117 from f115 progress f116 snapshot
+C018 animation/PartTransform f120 position f118 rotation f119 scale m128 toMatrix
+C019 animation/CameraPoseTrack f122 frameRate f121 poses
+C020 animation/CameraPose f123 translation f124 rotation m129 blend m130 identity
+C021 animation/WeaponClipTiming f125 duration f126 blendIn f127 blendOut f129 recoveryStart f128 restartStart f131 damageDelay f130 attackInterval f132 soundMarkers
+C022 animation/AnimationSnapshot f137 clip f140 time f135 sequence f138 previous f134 blendIn f136 blendOut f133 locomotionPose f139 locomotionCamera
+C023 animation/WeaponPlaybackConfig f141 weaponFov f142 fireInterval f143 equipTime f145 inputBufferLifetime f144 specialEquipProbability f147 finishBlendDuration f146 clips f148 specialInspectProbability m131 load
+C024 animation/WeaponSoundMarker f149 event f153 start f151 end f152 stopOnSequenceExit f150 duration
+C025 animation/PreviousClip f154 clip f156 time f155 snapshot
+# 客户端逻辑
+C029 client/PausableClock f180 INSTANCE f181 paused f182 elapsedSeconds f183 started f184 lastNanos m140 advance m141 seconds
+C030 client/DisclaimerStorage f185 accepted f186 configDirectory f187 LINES m142 load m143 isAccepted m144 accept
+C031 client/DisclaimerReadTimer f188 REQUIRED_MILLIS f189 currentMillis f190 startedAtMillis m145 remainingSeconds m146 isStarted m147 isComplete m148 update
+C033 client/SwordSkin f197 VANILLA_SWORDS f198 DEFAULT_WEAPON_ID m151 isSkinnedAs m152 selectedWeapon m153 isVanillaSword m154 weaponFor m155 isReplaceable m156 isEnabled
+C034 client/WeaponClientController f199 mainHand f200 preloadedWeapons f201 offHand f202 bridge f203 textureNames f204 inspectKeyDown f205 attackCounter f206 player f207 level f208 selectedSlot
+m157 inspect m158 weaponFov m159 syncHeldWeapon m160 onAttackResult m161 hasModWeapon m162 bufferAttack m163 hasSwordSkin m164 cameraPose m165 currentForm m166 snapshot m167 tick m168 tryAttack m169 attackCharge m170 startInspect
+C035 client/WeaponHandSession f209 soundSequence f210 attackStart f211 attackId f212 weapon f213 readyAt f214 specialEquip f215 swordSkin f216 form f217 playedMarkers f218 attackStage f219 lingeringSounds f220 movementBlender f221 activeSounds f222 damageSent f223 movementForm f224 controller f225 stackIdentity f226 animation f227 attackAccepted
+m171 updateMovement m172 stopSounds m173 setWeapon m174 advanceAttack m175 updateSounds m176 switchForm
+C036 client/ActiveWeaponSound f228 handle f230 endTime f229 stopOnSequenceExit
+C026 client/remote/RemotePlayerAnimationManager m132 bindWorld m133 retainPlayers m134 requireFinite m135 update m136 frame m137 predict f159 sessions f157 level
+C027 client/remote/RemotePlayerAnimationSession f161 form f162 active f163 solver f164 weapon f165 predictedItemId f166 predictedForm f168 predictedClip f169 predictedTime f170 predictionPending
+C028 client/remote/PlayerAnimationFrame f177 pose f171 weapon f179 form f176 clip f178 clipTime f173 meshes f175 materialFrame m138 isMedicalItem m139 headPose
+C037 combat/WeaponCombatProfiles f231 HITBOX_SCALE f232 DATA f233 REACH_SCALE f234 PROFILES m177 load m178 stateProfile m179 all m180 profile m181 parseProfile
+C038 combat/WeaponCombatProfile f237 name f238 lore f239 fireInterval f236 equipTime f235 attacks f240 stageIntervalsOnly m182 damageText m183 forDeltaMode m184 speedKeys m185 damageText m186 applyTo m187 attack m188 rangeKeys
+C039 combat/WeaponAttackStage f244 stage f245 damage f242 reach f241 radius f243 width f248 height f249 castTime f250 backswingTime f246 duration f247 headshotMultiplier m189 forDeltaMode m190 interval
+C040 combat/WeaponCombatData f252 profiles f251 stateProfiles
+C041 config/ModSettingsStorage f253 DEFAULT_FIRST_PERSON_SCALE f254 file f255 DEFAULTS f256 current f257 DEFAULT_HAND_SCALE m191 get m192 defaults m193 load m194 current m195 save
+C042 config/ModSettings f258 replaceSwordSkin f262 replaceSwordKnife f260 renderQuality f261 firstPersonScale f259 handScale m196 withReplaceSwordSkin m197 withHandScale m198 withRenderQuality m199 withFirstPersonScale m200 withReplaceSwordKnife
+C044 bridge/IrisCompat f263 ORIGINAL_SHADER_SCOPE f264 API m217 isShaderPackInUse m218 tryAssignPipeline m219 isOutsideShadowPass m220 assignPipeline m221 isOriginalShaderScope m222 originalShaderScope m223 initialize
+C045 bridge/ClientInputSnapshot f269 player f267 selectedSlot f277 mainHandItemId f271 offHandItemId f273 time f272 active m224 isActive m225 empty
+C046 bridge/IrisApiHandle f282 api f287 assignPipeline f285 isShaderPackInUse f286 isRenderingShadowPass f284 handProgram f283 entitiesProgram
+C047 profiling/WeaponProfiler f288 recording f289 MESH_SCOPES f290 ENABLED f291 LOGGER f292 STATE m226 readEnabledFlag m227 beginFrame m228 stage m229 endFrame m230 meshStage m231 weaponStage m232 openStage
+C048 profiling/PerformanceRecorder f293 STARTED m233 start m234 dumpSnapshot m235 configureRepository
+C049 profiling/ProfilerThreadState f294 lastFrameNanos f295 sampled f296 frameIndex f297 frameEvent f298 scope
+C050 profiling/ProfilerScope f299 weapon f301 form f300 clip
+C051 profiling/ClientFrameEvent f302 sampled f304 frameIndex f308 sincePreviousFrame f307 aborted
+C052 profiling/WeaponStageEvent f309 clip f310 form f311 material f312 stage f313 weapon f316 state f317 frameIndex f318 previousScope m236 rememberMeshes
+C053 render/WeaponShaderKind f321 $VALUES f322 textures m237 $values
+C054 render/WeaponTextureKind f323 SUFFIXED f324 suffix f325 $VALUES m238 $values
+C058 render/EffectPixelShader f349 bloodMaskChannel f350 screenBase f351 blade f352 flowPattern f353 tilingC f354 parameterA f355 colors f356 opacityMask f357 specialMask f358 parameterB f359 energyPattern f360 parameterD f361 kind f362 hasOpacityMask f363 gemMaskChannel f364 bloodScanMaskChannel f365 space f366 secondaryColor f367 primaryColor f368 noisePattern f369 arguments f370 screenDetail f371 circuit f372 alphaCutoff
+m285 boundTexture m286 shadePearl m287 shadeIridescent m288 shadeEnergy m289 shadeOcean m290 shadeHologram m291 shade m292 shadeJade m293 shadeScreen m294 shadeGem m295 shadeElegy m296 shadeBlood m297 shadeStarfield m298 shadeVolume
+C059 render/ScanBandTint f373 rgb f374 halfWidth f375 center f376 baseIntensity f377 bandIntensity f378 baseColor m299 isVisible m300 colorAt
+C060 render/BoundedByteCache f379 totalBytes f380 MAX_TOTAL_BYTES f381 entries f382 MAX_ENTRY_BYTES m301 get m302 clear
+C061 render/ByteSupplier m303 load
+C062 render/WeaponShaderpackTextures f383 MIN_VISIBLE_ALPHA f384 ALPHA_CUTOFF f385 PATTERN_SIZE f386 BLUR_METADATA m304 hasEffectLayer m305 lerp m306 packNormal m307 listAll m308 isBuiltinPath m309 encodePng m310 checkImageSize m311 readImageSize m312 parsePath m313 packBase m314 channel m315 toImage m316 effectTexture m317 blurMetadata m318 allTextures m319 toByte m320 resizeArea m321 baseTexture m322 readScaled m323 readScaledOr m324 texturePath m325 packSpecular
+C063 render/WeaponTextureEntry$1 C072 render/WeaponTextureEntry f387 $SwitchMap$dev$nachoneko$blockdelta$render$WeaponTextureKind
+C064 render/WeaponShaderpackTextureList f388 TEXTURES
+C065 render/ResourceStreamOpener m326 open
+C066 render/WeaponMaterialCatalog f389 EMPTY f390 materials f391 clipCurves f392 source m327 parseCurve m328 requireFinite m329 curveValue m330 materials m331 evaluate m332 source m333 objectOrEmpty m334 stringOr m335 frame m336 numberOr m337 material
+C067 render/WeaponMaterialUniforms m338 writeBlade m339 write m340 arguments m341 write m342 readParameters m343 colors m344 writeColor
+C055 render/WeaponMaterial f326 scalars f327 bloodScanMaskChannel f328 gemMaskChannel f329 alphaCutoff f330 vectors f331 source f332 baseAlphaIsOpacity f333 translucent f334 opacityFromMraAlpha f335 profile f336 bloodMaskChannel f337 textures
+m239 scalars m240 opacityFromMraAlpha m241 textureBinding m242 gemMaskChannel m243 bloodScanMaskChannel m244 profile m245 objectOrEmpty m246 alphaCutoff m247 scalar m248 baseAlphaIsOpacity m249 bloodMaskChannel m250 requireFinite m251 source m252 flag m253 vectors m254 vector m255 isTranslucent m256 texture m257 textures m258 maskChannel
+C056 render/WeaponEffectBaker f343 TWO_PI f347 WHITE_RGB f339 ENERGY_COLOR f338 GEM_COLOR f344 CAUSTICS_COLOR f341 SCREEN_COLOR f346 WHITE f345 SRGB_TO_LINEAR f342 LINEAR_TO_SRGB f340 NO_TINT
+m259 classify m260 buildSrgbToLinear m261 softProduct m262 channelByte m263 toSrgbByte m264 channel m265 lerp m266 requiredTextures m267 brightness m268 opacityTexture m269 linearChannel m270 clampTiling m271 scanTint m272 saturate m273 pulsingTint m274 toByte m275 hasEffect m276 textureName m277 power m278 packColor m279 phase m280 buildLinearToSrgb m281 wave m282 bake m283 smoothstep m284 blendColors
+C057 render/WeaponEffectBaker$1 f348 $SwitchMap$dev$nachoneko$blockdelta$render$WeaponShaderKind
+C068 render/SkyLightDirections f395 sunX f396 sunY f397 sunZ f394 moonX f393 moonY f398 moonZ f399 NONE m345 transform m346 packUniforms m347 fromAngles m348 horizonFade
+C069 render/MaterialVector f403 x f401 y f402 z f400 w m349 toArray
+C070 render/WeaponMaterialFrame f410 time f404 patternIntensity f412 scanProgress f409 sparkleIntensity f411 lineIntensity f406 energyOn f408 screenProgress f407 screenEmissive f405 energyWidth m350 toUniforms m351 pack
+C071 render/EffectTexture f415 width f413 height f414 pixels f416 MISSING m353 pixel m354 of m355 sample m356 interpolateChannel m357 isPresent
+C073 render/MaterialCurve f421 keys f422 defaultValue m367 evaluate
+C074 render/MaterialCurveKey f425 time f423 value f424 interpolation f426 arriveTangent f427 leaveTangent
+C075 model/LimbQuadFace f430 vertices f428 normalX f429 normalY f431 normalZ
+C076 model/LimbMeshPair f433 upper f432 lower
+C077 model/LimbVertex f434 x f438 y f436 z f437 u f435 v
+C078 model/AttachedSkinPart f439 name f444 boneOffset f442 geometry f443 clips f441 clipMapping f440 mountTransform
+C079 model/BoneOverrideClip f447 clip f445 time f446 bones f448 weight
+C080 model/StaticClipSample f449 clip f450 time
+C081 model/SkinnedBone f454 name f452 parent f453 bindPose f451 inverseBind
+C082 model/BoneClip f455 frameRate f457 frameCount f456 transforms
+C083 model/FrameInterval f458 from f460 to f459 fraction
+C084 model/HandClip f461 frameRate f463 frameCount f462 transforms
+C085 model/FirstPersonHandMatrices f466 weapon f464 rightWrist f465 leftWrist f467 rightForearm f468 leftForearm
+C086 model/SkinnedSubMesh f471 material f472 positions f473 normals f470 textureCoordinates f469 boneIndices f474 boneWeights f475 indices m368 boneIndex m369 vertexCount m370 boneWeight m371 readPosition m372 indexCount m373 bake m374 extract m375 readNormal
+C087 model/BoneTransform f476 translation f478 rotation f477 scale m376 toMatrix m377 blend
+C095 model/WeaponGripSpec f501 rightPalmLength f502 leftPalmLength f503 rightPalmOffset f500 leftPalmOffset f499 DEFAULT_RIGHT_PALM_OFFSET f504 DEFAULT_LEFT_PALM_OFFSET m378 readPalmOffset m379 load m380 palmLength m381 palmPosition m382 validOffset
+C101 model/FirstPersonArmSolver f520 LEFT_PALM_LENGTH f521 MIN_FOREARM_LENGTH f522 RIGHT_PALM_LENGTH m384 hasForearm m385 solve m386 solve m387 solve m388 trySolve
+C104 model/SkinnedAnchor f527 position f529 boneIndices f528 boneWeights m389 transform
+C108 model/BakedMesh f552 UNIQUE_OFFSETS f550 textureCoordinates f551 normals f553 material f554 positions f555 indices f556 bounds m390 indices m391 textureCoordinates m392 wrap m393 material m394 bounds m395 emitVertex m396 normals m397 triangleCount m398 emit m399 uniqueOffsets m400 positions
+C109 model/BakedMeshEmitter m401 emitQuads m402 emitTriangles m403 emit
+C110 model/MeshVertexSink m404 vertex
+C111 model/MeshSkinning m405 workspace m406 skin m407 skinAll m408 skinLod
+C112 model/CachedSkinnedMesh f557 mesh f558 boneRevisions f559 valid f560 bones m409 isCurrent m410 remember
+C113 model/SkinningCache f561 lastMatrices f562 revisions f563 entries m411 skin
+C118 model/SkinnedModelAsset f578 MAX_INDICES f580 MAX_RESOURCE_BYTES f581 MAX_CLIPS f582 MAX_MATERIALS f584 MAX_VERTICES f588 MAX_BONES f594 MAX_FRAMES f577 clips f579 worldModel f583 boneFallbacks f585 cameraAnimations f586 firstPersonModel f587 root f589 mechanism f590 idleBreathing f591 clipAliases f592 thirdPersonClips f593 grip f595 gripAdjustments f596 handClips f597 retargetTracks
+m426 handClip m427 applyMechanism m428 loadLenient m429 readFrame m430 requireFullyRead m431 withAliases m432 sampleHands m433 samplePose m434 blendWorldPose m435 worldModel m436 resolveClip m437 skinMatrices m438 loadWorldMeshes m439 gripAdjustments m440 validateFallbacks m441 boneMatrices m442 skinMatrices m443 invalid m444 bindPose m445 hasThirdPersonClip m446 requireMagic m447 decompose m448 requireRange m449 requireSameSkeleton m450 cameraPose m451 readBoneClips m452 readModel m453 sampleClips m454 requireAvailable m455 hasIdleBreathing m456 sampleThirdPerson m457 readName m458 loadProp m459 grip m460 readResource m461 sampleSkinMatrices m462 readHands m463 blendPose m464 hasClip m465 handClipDuration m466 readFrameRate m467 resolveThirdPersonClip m468 loadHandAnimations m469 requireFinite m470 frameAt m471 evaluationOrder m472 readRequired m473 readFloat m474 readHandClips m475 readClips m476 readMatrix m477 isRetargeted m478 sampleClip m479 openRequired m480 sampleHandClip m482 readTransform m483 hasHandClip m484 requireOwnPose m485 readModel m486 rotateBones m487 animateMechanism m488 firstPersonModel m489 loadSkinPart
+C119 model/SkinPartModel f598 geometry f599 clips f600 ownBoneCount f601 boneNames f602 parts f603 skinningCache f604 bindPoseResult f605 staticResults
+m490 clipNames m491 sampleBones m492 skin m493 sampleBones m494 geometry m495 meshes m496 attach m497 sampleBone m498 pose m499 transformed m500 boneMatrix m501 requireSameBinding m502 bindPose m503 pose m504 pose m505 pose m506 frozenAt m507 pose m508 decompose m509 merge m510 rigid m511 pose m512 meshes m513 clipDuration m514 evaluate
+C032 client/InspectInputGate f191 level f192 awaitingRelease f193 held f194 item f195 slot f196 player m149 update m150 reset
+C043 bridge/WeaponClientBridge m201 worldIdentity m202 canAttack m203 onAnimationStarted m204 input m205 supportsTwoHands m206 currentForm m207 isReadyToPreload m208 onWeaponSelected m209 preload m210 playSound m211 stopSound m212 sendAttack m213 onDamageMoment m214 playSound m215 playSound m216 stackIdentity
+C088 model/DisplayedForm f480 form f479 displayMesh
+C089 model/WeaponDisplaySpec f484 form f482 direction f483 front f481 excludedMaterials
+C090 model/DisplayMeshKey f486 weapon f485 form
+C091 model/FirstPersonWeaponFrame f489 weapon f487 hands f488 weaponMeshes f490 materialFrame f491 propMeshes
+C092 model/WristAndForearm f493 wrist f492 forearm
+C093 model/WorldMeshKey f495 weapon f494 form
+C094 model/IdleMeshKey f496 weapon f498 form f497 quality
+C096 model/GripOffsetWindow f507 start f505 end f506 fade f508 constantOffset f509 samples m383 offsetAt
+C097 model/NearGripCorrection f513 reference f511 offset f512 fullDistance f510 releaseDistance
+C098 model/GripOffsetSample f515 time f514 offset
+C099 model/MechanismPhaseTrack f517 sampleRate f516 phases
+C100 model/PropVisibility f519 start f518 end
+C102 model/WeaponProp f524 model f523 visibility
+C103 model/BladeAnchors f526 tip f525 base
+C105 model/SlashTrailSpec f533 material f531 bladeMaterial f532 historySeconds f530 startTimes
+C106 model/WorldAttachmentSpec f546 bone f544 offset f537 rotation f545 origin f539 preserveBoneScale f542 scale f536 storedForm f534 storedMaterials f538 mirrorWithHand f540 upright f541 groundClearance f543 handForm f535 handClips f547 boundsCorners
+C107 model/AttachmentPose f549 transform f548 bones
+C114 model/SkinningWorkspace f564 boneMatrices f565 transformed f566 normal f567 invertibleBones f568 position f569 normalMatrices m412 isVisible m413 normalMatrix m414 skin
+C115 model/ModelLodSet f570 indicesByQuality f571 meshesByQuality f572 fullMeshes m415 load m416 meshes
+C116 model/LimbMeshSplitter m417 split m418 splitLeggings m419 flattenAt m420 split m421 lerp m422 clip
+C117 model/LimbMeshBuilder f573 normals f574 textureCoordinates f575 positions f576 indices m423 addPolygon m424 build m425 toFloatArray
+C120 model/PosedSkinPart f606 meshes f607 boneMatrices f608 geometry m517 meshes m518 boneMatrix
+C121 model/BonePose f609 model f610 transforms m519 boneCount m520 boneMatrix m521 readBone
+C122 model/HandAnimationSet f611 clips m522 requireClip m523 sample m524 duration m525 clipNames
+C123 model/SkinnedModel f612 evaluationOrder f613 bones f614 subMeshes f615 minimum f616 maximum f617 lods m526 subMeshes m527 evaluationOrder m528 boneCount m529 parentBone m530 boneName m531 minimum m532 maximum m533 subMeshesForQuality
+C124 model/WeaponDisplayMeshes f620 DISPLAY_SCALE f621 DEPTH_MARGIN f622 SQRT_HALF f619 SPECS f618 DISPLAY_MESHES f623 THIRD_PERSON_TRANSFORMS
+m534 readAxis m535 resolveForm m536 displayTransform m537 displayMeshes m538 loadSpec m539 spec m540 rotateIntoDisplay m541 buildDisplayMeshes m542 thirdPersonTransform
+C125 model/WeaponPoseSampler f624 IDLE_MESHES f625 WORLD_MESHES
+m543 sampleClip m544 retargetHands m545 cameraPose m546 blendHands m547 reattachToPalm m548 retargetRelative m549 bonePose m550 firstPersonFrame m551 worldMeshes m552 blendForearm m553 idleMeshes m554 handPose m555 firstPersonFrame m556 idleMeshes m557 blendMatrix m558 blendRelative m559 firstPersonHands m560 firstPersonHands
+C126 model/GripAdjustments f626 MAX_WINDOWS f634 MAX_SAMPLES f632 NONE f627 clipAliases f628 leftHandScale f629 leftClips f630 rightClips f631 rightNearGrip f633 leftNearGrip
+m561 readNearGrip m562 readOffset m563 readVector m564 addWindowOffset m565 rightOffset m566 withAliases m567 offset m568 number m569 number m570 smoothstep m571 load m572 handScale m573 addClipOffset m574 readWindows m481 handScale
+C127 model/WeaponMechanism f635 bones f636 phaseTracks f637 loopClip m575 load m576 loopTime
+C128 model/WeaponProps f638 CACHE f639 props m577 of m578 meshes m579 samplePose
+C129 model/SlashTrail f642 SPECS f640 ANCHORS f641 NO_TRAIL m580 appendTo m581 store m582 findAnchors m583 loadSpec m584 anchorAt
+C130 model/WorldAttachments f643 SPECS m585 readVector m586 replaceMeshes m587 snapshot m588 materialPoses m589 blendTransform m590 loadSpecs m591 specs m592 isHandAction m593 attachmentPose m594 meshes
+C131 model/AttachmentSnapshot f644 mirroredPoses f645 poses m595 mirrored
+C132 model/MeshBounds f646 minX f651 minY f649 minZ f650 maxX f648 maxY f647 maxZ m596 isEmpty
+C133 resource/ProtectedResources f652 REFERENCE_MARKER m597 isProtectedPath m598 open m599 unlessReference
+C136 platform/render/WeaponVertexWriter m629 write
+C137 platform/render/BodyModelMarker
+C138 platform/render/MotionFrameHolder
+C139 platform/render/PlayerLimbMeshes f690 LIMBS f689 LEGGINGS m630 buildLimb m631 limb m632 leggings m633 buildLeggings
+C140 platform/render/LimbQuadCollector f691 z f692 y f693 faces f694 vertices f695 x f696 u f697 v
+C141 platform/render/SwordSkinItemModel f698 original f699 weapons
+C142 platform/render/PlayerArmRenderer m634 submit
+C143 platform/render/WeaponMeshRenderer m635 submitMesh m636 writeMesh m637 submit m638 submit m639 writeTinted m640 submit
+C144 platform/render/WeaponRenderPipelines f700 SHADER f703 WEAPON_SAMPLERS f701 SCREEN_SAMPLERS f702 PIPELINES
+m641 renderSetup m642 playerModel m643 bindTexture m644 renderSetup m645 vanillaEntityType m646 samplerLayout m647 buildPipeline m648 buildPipeline m649 prepare m650 pipelines m651 usesTriangles m652 renderSetup
+C145 platform/render/FirstPersonWeaponRenderer m653 submit m654 submit m655 submitArm
+C146 platform/render/WeaponItemModel f704 renderProperties f705 thirdPersonExtents f706 displayExtents f707 renderer f708 worldExtents f709 transform m656 bake
+C147 platform/render/SkyLight m657 current
+C148 platform/render/WeaponRenderTypes m658 screen m659 forMaterial m660 blade m661 blade m662 screen m663 bindTexture m664 forMaterial m665 screen m666 setup m667 textureId m668 usesShaderpackTextures m669 forMaterial
+C149 platform/render/WeaponItemRenderer f710 DISPLAY_TRANSFORM f711 weapon m670 collectExtents m671 collectExtents m672 submit m673 argument m674 extractArgument m675 argument m676 argument
+C150 platform/render/ModelPartState f715 part f713 pose f714 visible f712 skipDraw m677 capture m678 restore
+C151 platform/render/PipelineKey f717 weapon f716 material
+C152 platform/render/WeaponPipelines f719 entity f718 hand
+C153 platform/render/FirstPersonPlayer f724 model f727 skin f722 mainArm f725 slim f721 invisible f723 rightSleeve f720 leftSleeve f726 offHandEmpty
+C154 platform/render/WeaponItemArgument f728 display f730 originalShaders f729 thirdPerson
+C155 platform/render/AnimatedLeggingsModel f731 frame f732 boots f733 armorModel f734 rightLeg f735 leftLeg
+m679 isIdentityRoot m680 setupAnim m681 isStandardLeg m682 wrap m683 renderMesh m684 applyTransform m685 render m686 renderLeg
+C156 platform/render/PlayerLimbLayer m687 submitLimb m688 submitMesh m689 submit
+C157 platform/resource/ProtectedPackResources f736 delegate m690 wrap m691 wraps m692 protect
+C158 platform/screen/DisclaimerScreen f737 PADDING f745 BUTTON_WIDTH f746 BUTTON_HEIGHT f748 SCROLLBAR_WIDTH f738 draggingScrollbar f739 readTimer f740 parent f741 preview f742 scroll f743 acceptButton f744 lines f747 noticeLines
+m693 accept m694 drawPanel m695 textTop m696 pollDrag m697 panelWidth m698 thumbHeight m699 isOverScrollbar m700 scrollTo m701 decline m702 drawScrollbar m703 maxScroll m704 linksTop m705 panelLeft m706 contentHeight m707 panelHeight m708 scrollbarLeft m709 textBottom m710 panelTop
+C159 platform/compat/resource/PbrPackResources f749 delegate f750 hasProtectedResources f751 cache f752 resources
+m711 modId m712 isThisPack m713 listGenerated m714 encode m715 isSuppliedByThisPack m716 isNotOverridden m717 wrap m718 isModClientResource
+C160 platform/BlockDeltaKeys f753 CATEGORY f755 INSPECT f754 CONFIG m719 register
+C161 platform/MinecraftClientBridge
+C162 platform/ClientScreens m720 current m721 isOpen m722 isInspectDown m723 mainCamera m724 open
+C163 platform/PlayerAnimationController f757 level f758 ANIMATIONS f756 INSPECT_GATE m725 bindLevel m726 onAnimationStarted m727 frame m728 tick
+C164 platform/SettingsLabel f762 text f760 x f761 y f759 width
+C165 platform/SettingsScreen f763 parent f764 error f765 labels f766 listeningKey f767 settings m729 addButton m730 save m731 bindKey m732 addLabel
+f768 up
+f274 screenOpen f278 usingItem f268 spectator f281 inspectKeyDown f266 horizontalSpeed f270 sprinting f279 prone f275 swimming f280 forwardSpeed f276 sidewaysSpeed f265 verticalSpeed
+f158 dimension f160 offhand f167 predictedOffhand f174 animatesArms f172 offhand
+f320 triangles f319 vertices
+f314 skinnedMeshes f315 reskinnedMeshes
+# 以下三个字段的唯一写入方法没有调用者，按写入位置命名
+f305 scope f306 detail f303 active
+m352 toPreviewUniforms
+f419 directory f417 material f418 definition f420 kind m358 basePath m359 isScreen m360 usesSpecialMask m361 dependencies m362 builtinPath m363 usesNormal m364 generate m365 usesMra m366 boundTexture
+m515 withGeometry m516 retargetedTo
