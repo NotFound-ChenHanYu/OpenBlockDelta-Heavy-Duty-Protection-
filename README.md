@@ -84,17 +84,18 @@ private static boolean isMedicalItem(String weaponId) {
 
 ## blockdelta开发组的丑恶嘴脸
 
-<img width="1080" height="1459" alt="blockdelta" src="https://github.com/user-attachments/assets/f65b3e30-8dbf-4e73-bc25-58c64dfa1b70" /> 
-如图所示， Object大神 与 Herta1337大神联合羞辱他人并对其进行一个私下羞辱，对自己的 重型混淆保护-区块增量点JAR 感到十分的自信，最令笔者蒙古的是这位在区块增量的仓库内混吃等死的Herta1337大神为向主子 Object 证明自己强大的Vibe coding能力 通过区块增量仓库产出了一个区块增量-分支 哇我好厉害我有区块增量的源码诶 然后兴致冲冲的发布了由 jnic+ ​ ​VMProtect 保护 重型混淆保护-区块增量点JAR 并对他混上了 ​ ​VMProtect 的 .dat 文件进行了莫须有的自豪 领笔者蒙古      
+<img width="1080" height="1459" alt="blockdelta" src="https://github.com/user-attachments/assets/f65b3e30-8dbf-4e73-bc25-58c64dfa1b70" />  
+
+如图所示， [Object](https://baike.baidu.com/item/object/16169759)大神 与 Herta1337大神联合羞辱他人并对其进行一个私下羞辱，对自己的 [重型混淆](zelix.com)保护-区块增量点JAR 感到十分的自信，最令笔者蒙古的是这位在区块增量的仓库内混吃等死的Herta1337大神为向主子 [Object](https://baike.baidu.com/item/object/16169759) 证明自己强大的Vibe coding能力 通过区块增量仓库产出了一个区块增量-分支 哇我好厉害我有区块增量的源码诶 然后兴致冲冲的发布了由 [jnic](jnic.dev)+ ​ ​[VMProtect](https://vmpsoft.com/)   保护 [重型混淆](zelix.com)保护-区块增量点JAR 并对他混上了 ​ ​​[VMProtect](https://vmpsoft.com/) 的 .dat 文件进行了莫须有的自豪 领笔者蒙古      
 
 
 
-注意看区块增量开发组的Herta1337大神进行了一个名为后知后觉的动作，他们在看到本仓库后惊觉，我操我的狗屁通没给我上VMP
-<img width="397" height="330" alt="3ff2756d59485b98ef5b44a3bf6732c3" src="https://github.com/user-attachments/assets/de64ab30-f0da-4736-b06e-54b7f15f8819" /><img width="307" height="257" alt="ddd30a8299c6e5022e9b56802717b53b" src="https://github.com/user-attachments/assets/d6f728f0-c81e-4f70-970e-77e84e89f298" />
+注意看区块增量开发组的Herta1337大神进行了一个名为后知后觉的动作，他们在看到本仓库后惊觉，我操我的狗屁通没给我上[VMP](https://vmpsoft.com/)  
+<img width="397" height="330" alt="3ff2756d59485b98ef5b44a3bf6732c3" src="https://github.com/user-attachments/assets/de64ab30-f0da-4736-b06e-54b7f15f8819" /><img width="307" height="257" alt="ddd30a8299c6e5022e9b56802717b53b" src="https://github.com/user-attachments/assets/d6f728f0-c81e-4f70-970e-77e84e89f298" />  
 
-<img width="1080" height="1076" alt="107c7de3d4278d6bb66b6c554071335e" src="https://github.com/user-attachments/assets/76b4625d-b482-4510-8468-0a17543d39a2" />
-<img width="800" height="800" alt="97e10492ba197b2bb9ce95d634711101" src="https://github.com/user-attachments/assets/5e6a204c-67e0-4f90-b8c7-63cb0c98688d" />
-<img width="1920" height="1080" alt="8102b2abfed36c473d42a2f73c0a4478" src="https://github.com/user-attachments/assets/805b50dc-911f-4ed7-84cd-2666f872ab1e" />
+<img width="1080" height="1076" alt="107c7de3d4278d6bb66b6c554071335e" src="https://github.com/user-attachments/assets/76b4625d-b482-4510-8468-0a17543d39a2" />  
+<img width="800" height="800" alt="97e10492ba197b2bb9ce95d634711101" src="https://github.com/user-attachments/assets/5e6a204c-67e0-4f90-b8c7-63cb0c98688d" />  
+<img width="1920" height="1080" alt="8102b2abfed36c473d42a2f73c0a4478" src="https://github.com/user-attachments/assets/805b50dc-911f-4ed7-84cd-2666f872ab1e" />  
 
 
 ## 仓库内容
@@ -108,4 +109,21 @@ private static boolean isMedicalItem(String weaponId) {
 
 已知没测的：W01–W12、W18、W19 的画面，以及盔甲、声音、光影和多人。壳的具体产品和版本是根据特征推断的，文件里没有写。
 
-锐评对象是这套防护方案，与作者本人无关，请勿打扰。
+## 致谢
+
+-巴结且爱装逼使用gptdot混淆的护卫犬兼装逼犯Herta1337  
+-惨遭crk的[jnic](jnic.dev)  
+-负责[重型混淆](zelix.com)却被Herta1337大神指责的[GPTdot](chatgpt.com)  
+-[Blockdelta](https://www.bilibili.com/video/BV1RqyazVE6C)项目原始作者[Object](https://baike.baidu.com/item/object/16169759)  
+-没有被加上却被Herta1337拿来装逼的无辜加壳器[VMProtect](https://vmpsoft.com/)  
+-[Blockdelta](https://www.bilibili.com/video/BV1RqyazVE6C)教的宗教教徒们  
+-原始JAR本体 **[Blockdelta](https://www.bilibili.com/video/BV1RqyazVE6C)**  
+-受到人工监督并负责本次完全反混淆的溜溜梅[Claude](Claude.com)  
+-
+
+## Object大神与Herta1337大神你别急
+
+本仓库将会对object大神的持续更新[Blockdelta](https://www.bilibili.com/video/BV1RqyazVE6C)开源版本以体现出本仓库的开源精神  
+
+你如果要询问我为什么[Object](https://baike.baidu.com/item/object/16169759)有超链接而Herta1337哥没有？。  
+很显而易见的答案：Herta1337是废物在百度百科没词条  
