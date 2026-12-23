@@ -82,6 +82,11 @@ private static boolean isMedicalItem(String weaponId) {
 
 ---
 
+## blockdelta开发组的丑恶嘴脸
+
+<img width="1080" height="1459" alt="blockdelta" src="https://github.com/user-attachments/assets/f65b3e30-8dbf-4e73-bc25-58c64dfa1b70" /> 
+如图所示，[Object](https://baike.baidu.com/item/object/16169759)大神 与 Herta1337大神联合羞辱他人并对其进行一个私下羞辱，对自己的 重型混淆保护-区块增量点JAR 感到十分的自信，最令笔者蒙古的是这位在区块增量的仓库内混吃等死的Herta1337大神为向主子[Object](https://baike.baidu.com/item/object/16169759)证明自己强大的Vibe coding能力 通过区块增量仓库产出了一个区块增量-分支 哇我好厉害我有区块增量的源码诶 然后兴致冲冲的发布了由[jnic](jnic.dev)+ ​ ​[VMProtect](https://vmpsoft.com)保护 重型混淆保护-区块增量点JAR 并对他混上了 ​ ​[VMProtect](https://vmpsoft.com)的 .dat 文件进行了莫须有的自豪 领笔者蒙古
+
 ## 仓库内容
 
 | 路径 | 内容 |
