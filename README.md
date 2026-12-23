@@ -82,14 +82,12 @@ private static boolean isMedicalItem(String weaponId) {
 
 ---
 
-## 仓库内容（以下恢复正常说话）
+## 仓库内容
 
 | 路径 | 内容 |
 |---|---|
 | `deobf/` | 反混淆流水线、native 分析与提升工具、差分测试工具 |
 | `mappings/` | 类、方法、字段的名称映射 |
-| `reports/` | [native 层分析](reports/native-layer.md)、[手工改写说明](reports/manual-rewrites.md) |
-| `verification/` | 对照结果和[客户端测试记录](verification/client-run/RESULT.md) |
 
 本仓库不包含原版 JAR、DLL、模型贴图音频，也不包含还原后的模组源码，它们的权利属于各自的权利人。文档中提到的 `rebuild/` 和 `*.jar` 因此不在仓库里，运行日志也没有上传。
 
