@@ -90,7 +90,7 @@ private static boolean isMedicalItem(String weaponId) {
 
 
 
-注意看区块增量开发组的Herta1337大神进行了一个名为后知后觉的动作，他们在看到本仓库后惊觉，我操我的狗屁通没给我上[VMP](https://vmpsoft.com/)  
+注意看[区块增量](https://www.bilibili.com/video/BV1RqyazVE6C)开发组的**Herta1337**大神进行了一个名为后知后觉的动作，他们在看到本仓库后惊觉，我操我的[狗屁通](https://chatgpt.com)没给我上[VMP](https://vmpsoft.com/)  
 <img width="397" height="330" alt="3ff2756d59485b98ef5b44a3bf6732c3" src="https://github.com/user-attachments/assets/de64ab30-f0da-4736-b06e-54b7f15f8819" /><img width="307" height="257" alt="ddd30a8299c6e5022e9b56802717b53b" src="https://github.com/user-attachments/assets/d6f728f0-c81e-4f70-970e-77e84e89f298" />  
 
 <img width="1080" height="1076" alt="107c7de3d4278d6bb66b6c554071335e" src="https://github.com/user-attachments/assets/76b4625d-b482-4510-8468-0a17543d39a2" />  
@@ -111,19 +111,19 @@ private static boolean isMedicalItem(String weaponId) {
 
 ## 致谢
 
--巴结且爱装逼使用gptdot混淆的护卫犬兼装逼犯Herta1337  
--惨遭crk的[jnic](https://jnic.dev)  
--负责[重型混淆](https://zelix.com)却被Herta1337大神指责的[GPTdot](https://chatgpt.com)  
--[Blockdelta](https://www.bilibili.com/video/BV1RqyazVE6C)项目原始作者[Object](https://baike.baidu.com/item/object/16169759)  
--没有被加上却被Herta1337拿来装逼的无辜加壳器[VMProtect](https://vmpsoft.com/)  
--[Blockdelta](https://www.bilibili.com/video/BV1RqyazVE6C)教的宗教教徒们  
--原始JAR本体 **[Blockdelta](https://www.bilibili.com/video/BV1RqyazVE6C)**  
--受到人工监督并负责本次完全反混淆的溜溜梅[Claude](https://Claude.com)  
--
+- 巴结且爱装逼使用gptdot混淆的护卫犬兼装逼犯**Herta1337**   
+- 惨遭crk的[jnic](https://jnic.dev)  
+- 负责[重型混淆](https://zelix.com)却被**Herta1337**大神指责的[GPTdot](https://chatgpt.com)  
+- [Blockdelta](https://www.bilibili.com/video/BV1RqyazVE6C)项目原始作者[Object](https://baike.baidu.com/item/object/16169759)  
+- 没有被加上却被Herta1337拿来装逼的无辜加壳器[VMProtect](https://vmpsoft.com/)  
+- [Blockdelta](https://www.bilibili.com/video/BV1RqyazVE6C)教的宗教教徒们  
+- 原始JAR本体 **[Blockdelta](https://www.bilibili.com/video/BV1RqyazVE6C)**  
+- 受到人工监督并负责本次完全反混淆的溜溜梅[Claude](https://Claude.com)  
 
 ## Object大神与Herta1337大神你别急
 
-本仓库将会对object大神的持续更新[Blockdelta](https://www.bilibili.com/video/BV1RqyazVE6C)开源版本以体现出本仓库的开源精神  
+本仓库将会对[Object](https://baike.baidu.com/item/object/16169759)大神的持续更新[Blockdelta](https://www.bilibili.com/video/BV1RqyazVE6C)开源版本以体现出本仓库的开源精神  
 
-你如果要询问我为什么[Object](https://baike.baidu.com/item/object/16169759)有超链接而Herta1337哥没有？。  
-很显而易见的答案：Herta1337是废物在百度百科没词条  
+你如果要询问我为什么[Object](https://baike.baidu.com/item/object/16169759)有超链接而**Herta1337**没有？。  
+
+很显而易见的答案：**Herta1337是废物在百度百科没词条**
